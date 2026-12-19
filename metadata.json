@@ -1,0 +1,8 @@
+{
+  "name": "Remix BUSINESSARY",
+  "description": "BUSINESSARY — your business need us. A modern food-tech business insights platform unifying customer visits, repeat-rate analytics, and multi-platform review intelligence from Google, Zomato, and Swiggy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
